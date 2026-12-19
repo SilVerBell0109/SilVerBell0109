@@ -1,159 +1,108 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,100:5B8DEF&height=200&section=header&text=Jongeun%20Choi&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Web%20Developer%20%C2%B7%20AI%20Agent%20Builder&descSize=18&descAlignY=56" alt="Jongeun Choi" width="100%" />
-</p>
+## Choi JongEun · 최종은
 
-<p align="center">
-  <a href="https://github.com/SilVerBell0109">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=5B8DEF&center=true&vCenter=true&width=520&lines=Hi+there%2C+I'm+Jongeun+%F0%9F%91%8B;Web+Developer;Building+AI+Agents+with+MCP;Software+Student+%40+Kookmin+Univ." alt="Typing SVG" />
-  </a>
-</p>
+**LLM agents · MCP servers (Python) · iOS (Swift)**<br>
+Kookmin University, School of Software · AI·SW Maestro, 17th cohort (completed)
 
-<p align="center">
-  무엇이든 하고 싶어하는 <b>"하고재비"</b> 개발자, 최종은입니다.
-</p>
+I build MCP servers in Python, and I have built LLM agents and Next.js web services with AI coding agents, owning the requirements, design, and verification.<br>
+Python으로 MCP 서버를 만들고, 요구사항·설계·검증을 맡아 AI 에이전트로 LLM 에이전트와 Next.js 웹 서비스를 만들어 왔습니다.
 
-## 🙋 About Me
+[**Portfolio · 이력서 (KO)**](https://profile.silverbell.dev) &nbsp;·&nbsp; [**Resume (EN)**](https://profile.silverbell.dev/en) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/%EC%A2%85%EC%9D%80-%EC%B5%9C-a944a0271/) &nbsp;·&nbsp; [alex.choi@daum.net](mailto:alex.choi@daum.net)
 
-- 🎓 Software student at **Kookmin University** (College of Software Convergence)
-- 🌐 Member of **WINK**, a web development club
-- 🤖 Building AI agents with **MCP** and **Claude**
-- 🏆 **Excellence Award** at the KOSCOM AI Agent Challenge 2025
-- 🌱 Currently learning **Spring Boot**
-- ⚡ Fun fact: I'm a *hagojaebi* — someone who wants to try everything
+<br>
 
-## 🛠️ Tech Stack
+### Featured work · 대표 작업
 
-**Languages**
+<img align="right" width="40%" src="assets/mcp.jpg" alt="Architecture of the three retirement-planning MCP servers">
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,c" alt="Languages" />
+#### [Retirement-planning AI agent MCP servers](https://github.com/SilVerBell0109/retirement-planning-mcp) <sub>2025.09–12</sub>
 
-**Frontend**
+🏆 Excellence Award, Koscom AI Agent Challenge 2025 (Koscom CEO Award)
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" alt="Frontend" />
+- Led development on a 4-person team (34 of 41 commits during the competition)
+- Designed and built 3 MCP servers for saving, investing, and withdrawal — 24 tools, about 6,400 lines of Python
+- Packaged them as Docker images, published them to Docker Hub, and connected them to Claude Desktop
 
-**Backend & Infra**
+코스콤 AI Agent Challenge 2025 우수상 · 4인 팀 개발 주도 · 적립·투자·인출 MCP 서버 3개(도구 24개) 설계·구현<br>
+`Python` `MCP` `Docker` `pykrx` · [Repo](https://github.com/SilVerBell0109/retirement-planning-mcp) · [Demo video](https://youtu.be/T_6UD525qdA)
 
-<img src="https://skillicons.dev/icons?i=spring,prisma,docker,vercel,linux" alt="Backend and infra" />
+<br clear="right">
 
-**AI**
+<img align="right" width="40%" src="assets/zzazan.jpg" alt="ZzaZan website home page">
 
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+#### [ZzaZan](https://zzazan.ai): a photo organizer app for parents <sub>2026.06–11</sub>
 
-**Tools**
+AI·SW Maestro 17th cohort project · 3-person team
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" alt="Tools" />
+- Primary iOS developer: built most feature modules, including gallery, search, people, and sharing
+- Released as a team on the App Store and Google Play (Android was built by a teammate) — 3,725 downloads (2026.10.21–11.17)
+- Found and fixed a defect that left face-quality checks switched off in release builds
+- Shipped 16 iOS releases in 51 days, starting with 1.0.0
+- Wrote the product requirements document (PRD)
 
-## 🚀 Featured Projects
+iOS 주 개발 · 3인 팀 · 팀으로 App Store·Google Play 출시(Android는 팀원 담당) · 다운로드 3,725(2026.10.21~11.17)<br>
+`Swift` `SwiftUI` `Core ML` `SwiftData` · [App Store](https://apps.apple.com/kr/app/id6799102499) · [Google Play](https://play.google.com/store/apps/details?id=ai.zzazan.app) · <sub>source is private</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br clear="right">
 
-### 🏦 [Retirement Planning MCP](https://github.com/SilVerBell0109/retirement-planning-mcp)
+#### [Contract risk-clause analysis agent](https://github.com/unhoyeo/swmaestro-ai-education) <sub>2026.05–06</sub>
 
-🏆 **Excellence Award** · KOSCOM AI Agent Challenge 2025
+AI·SW Maestro AI training assignment · 5-person team
 
-A Docker-based MCP server suite for Claude Desktop that automates retirement planning — saving, investing and withdrawal strategies.
+- Built the pipeline that parses contract documents with Upstage Document Parse
+- Detected the contract type and applied per-type risk criteria (prompts)
+- Owned requirements and verification for my features; implemented with an AI coding agent (Claude Code)
 
-- Sole developer on the team, from planning to deployment
-- Three Python MCP servers, published on Docker Hub
+5인 팀 · 계약서 파싱 파이프라인과 계약 유형 판별·유형별 위험 기준 프롬프트 담당 · AI 에이전트로 구현<br>
+`Python` `FastAPI` `LangGraph` `Solar Pro` · [Repo](https://github.com/unhoyeo/swmaestro-ai-education)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+<br>
 
-</td>
-<td width="50%" valign="top">
+<img align="right" width="150" src="assets/sairyu.jpg" alt="SAIRYU mobile product list">
 
-### 🧩 [BOJ Planner](https://github.com/SilVerBell0109/boj_planner)
+#### [SAIRYU](https://sairyu.kr): Figma design → Cafe24 store skin <sub>2026.09</sub>
 
-🔗 [Live Demo](https://boj-planner-0109.vercel.app/)
+Solo · owned requirement decisions and review; implemented with an AI agent (Claude)
 
-A planner web app for Baekjoon (BOJ) problem solving. Sign in with GitHub, link your BOJ account, then plan and track what you solve.
+- Backed up the live mobile skin, then revised it in 16 rounds (header, product pages, cart and checkout, login)
+- Found the cause of a Kakao login error (KOE006): a `redirect_uri` prefix
+- Packaged the workflow as a Claude Code plugin (9 agents, 13 commands)
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+피그마 시안을 운영 중인 쇼핑몰 스킨으로 이식 · 1인 · AI 에이전트로 구현<br>
+`Cafe24` `HTML/CSS` `Figma REST API` `Chrome CDP` · [sairyu.kr](https://sairyu.kr)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br clear="right">
 
-### 🍀 [숨쉴 취미.zip](https://github.com/SilVerBell0109/ss_hobby)
+### More on GitHub · 그 밖의 공개 저장소
 
-🔗 [Live Demo](https://files-mu-liard.vercel.app)
+| Repo | What |
+|---|---|
+| [boj_planner](https://github.com/SilVerBell0109/boj_planner) | Planner for Baekjoon problem solving — GitHub sign-in, BOJ account link · `Next.js` `TypeScript` |
+| [table-shot](https://github.com/SilVerBell0109/table-shot) | macOS menu bar app that captures your desk with the Mac's Desk View camera · built with Claude Code · `Swift` |
+| [ss_hobby](https://github.com/SilVerBell0109/ss_hobby) | Hobby.zip, 5-person team assignment — PM and planning lead; my share of the code was built with Claude · `JavaScript` |
+| [snake-game](https://github.com/SilVerBell0109/snake-game) | C++ course project: terminal Snake game with NCurses, multi-file OOP · built with Claude Code · `C++` |
 
-A hobby recommendation site for stressed-out college students — a catalog of 43 hobbies, an emoji quiz game and survey-based matching. Built by a team of five.
+<sub>Most of my 2026 personal work was built with an AI agent (Claude), with me owning the requirements, design, and verification. · 2026년 개인 작업 대부분은 요구사항·설계·검증을 맡고 AI 에이전트(Claude)로 구현했습니다.</sub>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+### Awards · 수상
 
-</td>
-<td width="50%" valign="top">
+| Date | Award |
+|---|---|
+| 2025.12 | Excellence Award, Koscom AI Agent Challenge 2025 · 코스콤 AI Agent Challenge 우수상 (4인 팀) |
+| 2022 | Special Award, Nexon Youth Programming Challenge (NYPC) 2022 Round 2 · 특별상 |
+| 2022.07 | Encouragement Award, ICT Award Korea 2022 (algorithm programming) · 장려상 |
+| 2020.08 | Encouragement Award, Kookmin University Algorithm Contest · 장려상 (고교 재학 중) |
 
-### 🐍 [Snake Game](https://github.com/SilVerBell0109/snake-game)
+### Certifications · 자격
 
-A terminal Snake game in C++ with NCurses — rewritten as a multi-file OOP design with four stages, six special items, high-score saving and Docker support.
+| Date | Certification |
+|---|---|
+| 2026.10 | TOPCIT Level 3 (550 / 1000) |
+| 2026.05 | Programmers PCCE Lv.4 (C++) |
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![NCurses](https://img.shields.io/badge/NCurses-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+### Stack · 기술
 
-</td>
-</tr>
-</table>
-
-## 🏆 Awards
-
-| Year | Competition | Award |
-|:---:|---|---|
-| 2025 | KOSCOM AI Agent Challenge | 🥈 Excellence Award (KOSCOM CEO Award) |
-| 2022 | 19th ICT Award Korea — Algorithm Programming, High School Division | 🏅 Honorable Mention |
-| 2020 | 5th Kookmin University Algorithm Contest | 🏅 Honorable Mention |
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SilVerBell0109&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&theme=github_dark&title_color=5B8DEF&icon_color=5B8DEF" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=SilVerBell0109&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&title_color=5B8DEF&icon_color=5B8DEF" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SilVerBell0109&layout=compact&langs_count=6&hide=dockerfile,makefile,shell&hide_border=true&theme=github_dark&title_color=5B8DEF" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SilVerBell0109&layout=compact&langs_count=6&hide=dockerfile,makefile,shell&hide_border=true&title_color=5B8DEF" alt="Top languages" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SilVerBell0109&hide_border=true&theme=dark&background=0D1117&ring=5B8DEF&fire=5B8DEF&currStreakLabel=5B8DEF" />
-    <img src="https://streak-stats.demolab.com/?user=SilVerBell0109&hide_border=true&ring=5B8DEF&fire=5B8DEF&currStreakLabel=5B8DEF" alt="GitHub streak" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SilVerBell0109/SilVerBell0109/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/SilVerBell0109/SilVerBell0109/output/github-snake.svg" alt="Snake eating my contribution graph" />
-  </picture>
-</p>
-
-## 📫 Connect
-
-<p align="center">
-  <a href="https://github.com/SilVerBell0109"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://hub.docker.com/u/silverbell0109"><img src="https://img.shields.io/badge/Docker_Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Hub" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SilVerBell0109&label=Profile%20views&color=5B8DEF&style=flat-square" alt="Profile views" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B8DEF,100:1E293B&height=110&section=footer" alt="" width="100%" />
-</p>
+**AI / LLM** — MCP servers (Python), LangChain, LangGraph, Upstage Document Parse, Solar Pro, Claude Code plugins<br>
+**Apps** — Swift, SwiftUI, SwiftData, Core ML<br>
+**Web** — Next.js, React, TypeScript, Tailwind · FastAPI<br>
+**Data & deploy** — PostgreSQL, Supabase, Docker, Vercel, GitHub Actions<br>
+**Languages** — Python, TypeScript, Swift, C++
